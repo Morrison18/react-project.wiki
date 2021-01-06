@@ -1,1 +1,4 @@
 Welcome to the react-project wiki!
+
+# My Favourite albums app
+On going to this app on the home page you see a carousel with 3 albums that auto plays this is from bootstrap on the top of the page in the nav bar you can click on add album this routes you to a add component where you can add you band name, album name and you can add an image address for the album art, then you can click on favourite albums this component shows you all the albums you have added, there are two buttons under each album delete and an update the delete removes the data out of the database and the update brings you to a page where you can edit the data. 
